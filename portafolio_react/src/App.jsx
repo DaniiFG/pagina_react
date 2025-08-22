@@ -27,10 +27,10 @@ export default function Portfolio() {
 
   const skills = [
     { name: 'JavaScript', icon: <Code className="w-6 h-6" />, level: 90 },
-    { name: 'React', icon: <Code className="w-6 h-6" />, level: 85 },
-    { name: 'Node.js', icon: <Server className="w-6 h-6" />, level: 80 },
-    { name: 'Python', icon: <Code className="w-6 h-6" />, level: 75 },
-    { name: 'SQL', icon: <Database className="w-6 h-6" />, level: 85 },
+    { name: 'React', icon: <Code className="w-6 h-6" />, level: 60 },
+    { name: 'Node.js', icon: <Server className="w-6 h-6" />, level: 70 },
+    { name: 'Python', icon: <Code className="w-6 h-6" />, level: 70 },
+    { name: 'SQL', icon: <Database className="w-6 h-6" />, level: 100 },
     { name: 'UI/UX Design', icon: <Palette className="w-6 h-6" />, level: 70 }
   ];
 
@@ -76,7 +76,7 @@ export default function Portfolio() {
         <div className="max-w-6xl mx-auto px-6 py-4">
           <div className="flex justify-between items-center">
             <div className="text-2xl font-bold bg-gradient-to-r from-blue-400 to-purple-500 bg-clip-text text-transparent">
-              Tu Nombre
+              Presentación
             </div>
             <div className="hidden md:flex space-x-8">
               {['home', 'about', 'skills', 'experience', 'hobbies', 'contact'].map((section) => (
@@ -104,7 +104,7 @@ export default function Portfolio() {
         <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center">
           <div className={`transition-all duration-1000 ${isVisible ? 'opacity-100 translate-x-0' : 'opacity-0 -translate-x-10'}`}>
             <h1 className="text-5xl md:text-7xl font-bold mb-6 bg-gradient-to-r from-white via-blue-200 to-purple-200 bg-clip-text text-transparent animate-pulse">
-              TU NOMBRE
+              Daniel García 
             </h1>
             <h2 className="text-2xl md:text-3xl text-gray-400 mb-8 font-light">
               Desarrollador Full Stack & Diseñador
@@ -134,7 +134,7 @@ export default function Portfolio() {
               <div className="w-80 h-80 mx-auto bg-gradient-to-br from-blue-400 to-purple-400 rounded-full flex items-center justify-center shadow-2xl animate-pulse">
                 <div className="w-80 h-80 mx-auto bg-gradient-to-br from-blue-400 to-purple-400 rounded-full p-2 shadow-2xl">
                 <img 
-                  src="/yo.jpg" 
+                  src="/yox3.jpg" 
                   alt="Tu Nombre - Desarrollador Full Stack"
                   className="w-full h-full object-cover rounded-full"
                 />
@@ -168,19 +168,19 @@ export default function Portfolio() {
                 productos.
               </p>
               <p className="text-lg text-gray-300 leading-relaxed">
-                Cuando no estoy programando, disfruto de la fotografía, tocar música y 
-                explorar nuevos lugares para tomar el mejor café de la ciudad.
+                Cuando no estoy programando, disfruto de los videojuegos, escuchar música y 
+                explorar nuevas formas de aprendizaje.
               </p>
             </div>
             <div className="grid grid-cols-2 gap-6">
               <div className="bg-gray-700 p-6 rounded-lg transform hover:scale-105 transition-transform duration-300">
                 <Award className="w-12 h-12 text-blue-400 mb-4" />
-                <h3 className="text-xl font-semibold mb-2">4+ Años</h3>
+                <h3 className="text-xl font-semibold mb-2">2+ Años</h3>
                 <p className="text-gray-400">Experiencia profesional</p>
               </div>
               <div className="bg-gray-700 p-6 rounded-lg transform hover:scale-105 transition-transform duration-300">
                 <Code className="w-12 h-12 text-purple-400 mb-4" />
-                <h3 className="text-xl font-semibold mb-2">50+ Proyectos</h3>
+                <h3 className="text-xl font-semibold mb-2">10+ Proyectos</h3>
                 <p className="text-gray-400">Completados exitosamente</p>
               </div>
               <div className="bg-gray-700 p-6 rounded-lg transform hover:scale-105 transition-transform duration-300">
@@ -293,11 +293,11 @@ export default function Portfolio() {
               <div className="space-y-4">
                 <div className="flex items-center space-x-4">
                   <Mail className="w-6 h-6 text-blue-400" />
-                  <span className="text-gray-300">tu.email@ejemplo.com</span>
+                  <span className="text-gray-300">daniigar2005@gmail.com</span>
                 </div>
                 <div className="flex items-center space-x-4">
                   <Phone className="w-6 h-6 text-blue-400" />
-                  <span className="text-gray-300">+57 123 456 7890</span>
+                  <span className="text-gray-300">+57 322 226 1650</span>
                 </div>
                 <div className="flex items-center space-x-4">
                   <MapPin className="w-6 h-6 text-blue-400" />
@@ -352,7 +352,7 @@ export default function Portfolio() {
       {/* Footer */}
       <footer className="bg-gray-900 py-8 px-6 text-center text-gray-400">
         <div className="max-w-6xl mx-auto">
-          <p>&copy; 2025 Tu Nombre. Todos los derechos reservados.</p>
+          <p>&copy; 2025 Daniel Garcia. Todos los derechos reservados.</p>
         </div>
       </footer>
     </div>
